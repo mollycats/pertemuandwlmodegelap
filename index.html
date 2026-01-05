@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Gen-Z Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="alert('Selamat Datang di Kelas Desain Web Lanjutan')">
+    <header class="navbar">
+        <div class="logo">
+            <img src="https://i.pinimg.com/222x/97/2c/af/972caf7102df63a21ae4bdde7cf7abea.jpg" alt="Logo">
+            <span>Genz Room</span>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <a href="">Home</a>
+            <div class="dropdown">
+            <button class="dropbtn" aria-expanded="false" aria-controls="about-menu">About</button>
+            <div class="dropdown-content" id="about-menu">
+                <a href="">Profil</a>
+                <a href="">Our Team</a>
+            </div>
+            </div>
+            <a href="">Community</a>
+            <a href="">Project</a>
+            <a href="">Contact</a>
+            <button id="themeToggle" class="theme-toggle" aria-label="Tombol Dark dan Light">🌙</button>
+        </nav>
+        <button class="burger" id="burgerBtn" aria-label="Tombol Menu Mobile">☰</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-image">
+            <img src="https://img.freepik.com/vektor-gratis/interior-ruang-kelas-kosong-dengan-papan-tulis_1308-65378.jpg?semt=ais_hybrid&w=740&q=80" alt="gambar">
+        </div>
+        <div class="hero-text">
+            <h2>Be Strong, Be Creative, No Stress!</h2>
+            <p>Kelas Desain Web 3A kreatir muda berbakat</p>
+        </div>
+    </section>
+
+    <section class="grid-gallery">
+        <div class="card">🎹Music</div>
+        <div class="card">🎤Singing</div>
+        <div class="card">⚽Football</div>
+        <div class="card">💻Coding</div>
+        <div class="card">🎥Film</div>
+        <div class="card">📷Fotography</div>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; DWL3A Genz Room Generation | Made With ❤️</p>
+    </footer>
+
+    <div id="modal-alert" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <p>Contoh Alert</p>
+            <button id="tombol-tutup">Tutup</button>
+        </div>
+    </div>
+</body>
+    <script src="script.js"></script>   
+</html>
